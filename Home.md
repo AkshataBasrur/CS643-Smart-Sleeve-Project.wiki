@@ -1,9 +1,10 @@
 # **Welcome to Smart Sleeve Wiki**
 # **Team:**
+
+Akshata Basrur <br />
 Ankit Mohokar <br />
 Gayatri Pisal <br />
 Manjusha Jagtap <br />
-Akshata Basrur <br />
 Pinak Honmode <br /> <br />
 <a href = "https://drive.google.com/file/d/12jniZggDLy_9GgjQU2jA00pqGjXU_1Ex/view?usp=sharing"> Team Photo </a>
 
